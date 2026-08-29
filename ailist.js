@@ -253,6 +253,7 @@ const cateTool = [
       { name: "Codiumate", description: "AI agent that interacts with your codebase to help with PR reviews and code changes.", url: "https://www.codium.ai/" },
       { name: "Windsurf", description: "A modern IDE built around AI, designed to work with tools like GPT Engineer.", url: "https://www.windsurf.ai/" },
       { name: "Cursor", description: "The AI-first code editor built for pair programming with an AI agent.", url: "https://www.cursor.com/" },
+      { name: "Agent QA", description: "Natural-language regression testing for web, Android, and iOS.", url: "https://github.com/vostride/agent-qa" },
       { name: "Bolt.new", description: "AI-powered tool to quickly build and deploy web applications.", url: "https://bolt.new/" }
     ]
   }
